@@ -1,0 +1,28 @@
+{
+  "$schema": "../../node_modules/nx/schemas/project-schema.json",
+  "name": "client",
+  "projectType": "application",
+  "sourceRoot": "apps/client/src",
+  "targets": {
+    "serve": {
+      "executor": "@nx/vite:dev-server",
+      "options": {
+        "buildTarget": "client:build",
+        "port": 4200
+      }
+    },
+    "build": {
+      "executor": "@nx/vite:build",
+      "options": {}
+    },
+    "preview": {
+      "executor": "@nx/vite:preview",
+      "options": {
+        "root": "apps/client"
+      }
+    }
+  }
+}
+
+
+

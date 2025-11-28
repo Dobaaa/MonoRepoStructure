@@ -8,6 +8,12 @@
     },
     {
       "path": "./apps/frontMono"
+    },
+    {
+      "path": "./client"
+    },
+    {
+      "path": "./admin-panel"
     }
   ]
 }

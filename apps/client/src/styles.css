@@ -1,0 +1,18 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url('https://fonts.googleapis.com/css2?family=Epilogue:ital,wght@0,100..900;1,100..900&family=Sora:wght@100..800&display=swap');
+
+:root {
+  --color-primary: #704FE6;     
+  --color-secondary: #785DD7;   
+  --color-bg: #E9E2FF;         
+  --color-text: #17254E;        
+  --color-p: #333931;  
+  --color-y:#FFD25D;
+}
+
+body{
+  font-family: "Epilogue", sans-serif;
+}

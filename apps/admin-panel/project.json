@@ -1,0 +1,27 @@
+{
+  "$schema": "../../node_modules/nx/schemas/project-schema.json",
+  "name": "admin-panel",
+  "projectType": "application",
+  "sourceRoot": "apps/admin-panel/src",
+  "targets": {
+    "serve": {
+      "executor": "@nx/vite:dev-server",
+      "options": {
+        "buildTarget": "admin-panel:build",
+        "port": 4200
+      }
+    },
+    "build": {
+      "executor": "@nx/vite:build",
+      "options": {}
+    },
+    "preview": {
+      "executor": "@nx/vite:preview",
+      "options": {
+        "root": "apps/admin-panel"
+      }
+    }
+  }
+}
+
+

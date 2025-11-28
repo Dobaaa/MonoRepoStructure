@@ -93,7 +93,11 @@
       "library": {
         "style": "tailwind",
         "linter": "eslint"
-      }
+      },
+      "projects": {
+  "client": "apps/client",
+  "admin-panel": "apps/admin-panel"
+}
     }
   }
 }
